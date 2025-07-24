@@ -1,7 +1,7 @@
 import { Link } from "./link";
 
 const linkClass =
-  "text-blue-700 hover:text-blue-500 transition-colors duration-200 dark:text-blue-500 dark:hover:text-blue-700";
+  "font-medium text-blue-600 hover:text-blue-500 transition-colors duration-200";
 
 export const About = () => (
   <div className="flex flex-col gap-4 font-sans text-sm sm:text-base text-wrap">
