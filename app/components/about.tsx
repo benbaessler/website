@@ -7,7 +7,7 @@ export const About = () => (
   <div className="flex flex-col gap-4 font-sans text-sm sm:text-base text-wrap">
     <span>
       {`I'm a 21-year-old software engineer interested in
-  decentralization, design, and psychology. My goal is to create
+  decentralization, graphic design, and UX design. My goal is to create
   something that changes at least 1 billion lives for the better.`}
     </span>
     <span>
@@ -20,7 +20,7 @@ export const About = () => (
       <Link href="https://ponder.social" className={linkClass}>
         Ponder
       </Link>
-      {`. Now, I'm spending my time building my own projects, mainly on
+      {`. Now, I spend my time building my own projects, mainly on
   Farcaster. My most recent project is `}
       <Link href="https://farcaster.xyz/~/channel/dash" className={linkClass}>
         Dash
