@@ -7,7 +7,7 @@ export const About = () => (
   <div className="flex flex-col gap-4 font-sans text-sm sm:text-base text-wrap">
     <span>
       {`I'm a 21-year-old software engineer interested in
-  decentralization, graphic design, and UX design. My goal is to create
+  decentralization, AI, and design. My goal is to create
   something that changes at least 1 billion lives for the better.`}
     </span>
     <span>
