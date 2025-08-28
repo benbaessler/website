@@ -13,6 +13,7 @@ export const Links = () => {
 
   return (
     <div className="flex flex-col sm:flex-row gap-3  font-sans font-medium text-sm sm:text-base">
+      <SocialLink href="https://x.com/basslerben" label="twitter" />
       <SocialLink href="https://farcaster.xyz/benbassler" label="farcaster" />
       <SocialLink href="https://paragraph.com/@benbassler" label="paragraph" />
       <SocialLink href="https://github.com/benbaessler" label="github" />
