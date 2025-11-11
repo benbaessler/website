@@ -20,12 +20,7 @@ export const About = () => (
       <Link href="https://ponder.social" className={linkClass}>
         Ponder
       </Link>
-      {`. Now, I spend my time building my own projects, mainly on
-  Farcaster. My most recent project is `}
-      <Link href="https://farcaster.xyz/~/channel/dash" className={linkClass}>
-        Dash
-      </Link>
-      .
+      {`. I'm currently spending my time building my own projects.`}
     </span>
     <span>Based in Munich, Germany.</span>
   </div>
