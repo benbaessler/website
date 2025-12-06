@@ -10,20 +10,21 @@
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
-    "@vercel/analytics": "^1.5.0",
+    "@vercel/analytics": "^1.6.1",
+    "benbassler.com": ".",
     "next": "15.4.2",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5.8.3",
-    "@types/node": "^20.19.9",
-    "@types/react": "^19.1.8",
-    "@types/react-dom": "^19.1.6",
-    "@tailwindcss/postcss": "^4.1.11",
-    "tailwindcss": "^4.1.11",
-    "eslint": "^9.31.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^20.19.25",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@tailwindcss/postcss": "^4.1.17",
+    "tailwindcss": "^4.1.17",
+    "eslint": "^9.39.1",
     "eslint-config-next": "15.4.2",
-    "@eslint/eslintrc": "^3.3.1"
+    "@eslint/eslintrc": "^3.3.3"
   }
 }
