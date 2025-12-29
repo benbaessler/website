@@ -19,7 +19,7 @@ export default function Home() {
           <p className="animate-entrance" data-delay="2">
             In the past, I built software at{" "}
             <Link href="https://morpho.org" className="underline font-regular">Morpho Labs</Link> and{" "}
-            <Link href="https://ponder.so" className="underline font-regular">Ponder</Link>.
+            <Link href="https://ponder.social" className="underline font-regular">Ponder</Link>.
           </p>
 
           <p className="animate-entrance font-serif italic" data-delay="2">
