@@ -30,7 +30,7 @@ body {
 @keyframes fade-in-up {
   from {
     opacity: 0;
-    transform: translateY(7px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -40,16 +40,16 @@ body {
 
 .animate-entrance {
   opacity: 0;
-  animation: fade-in-up 500ms cubic-bezier(0.33, 1, 0.68, 1) forwards;
+  animation: fade-in-up 550ms cubic-bezier(0.33, 1, 0.68, 1) forwards;
   will-change: opacity, transform;
 }
 
 /* Stagger delays */
-.animate-entrance[data-delay="1"] { animation-delay: 300ms; }
-.animate-entrance[data-delay="2"] { animation-delay: 400ms; }
-.animate-entrance[data-delay="3"] { animation-delay: 500ms; }
-.animate-entrance[data-delay="4"] { animation-delay: 600ms; }
-.animate-entrance[data-delay="5"] { animation-delay: 650ms; }
+.animate-entrance[data-delay="1"] { animation-delay: 50ms; }
+.animate-entrance[data-delay="2"] { animation-delay: 200ms; }
+.animate-entrance[data-delay="3"] { animation-delay: 300ms; }
+.animate-entrance[data-delay="4"] { animation-delay: 400ms; }
+.animate-entrance[data-delay="5"] { animation-delay: 450ms; }
 
 /* Respect reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
