@@ -1,4 +1,4 @@
-import { Link } from "./link";
+import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
@@ -23,15 +23,21 @@ export const Projects = () => (
     <span className="text-foreground-muted">Projects</span>
     <div className="flex flex-col gap-2">
       {projects.map((project) => (
-        <div
+        <a
           key={project.name}
-          className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-0"
+          href={project.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-0 transition-colors duration-200"
         >
-          <Link href={project.href} className="sm:w-40 shrink-0">
+          <span className="sm:w-44 shrink-0 flex items-center gap-1.5 font-medium text-foreground-text group-hover:text-foreground">
             {project.name}
-          </Link>
-          <span className="text-foreground-muted">{project.description}</span>
-        </div>
+            <ExternalLink size={14} />
+          </span>
+          <span className="text-foreground-muted group-hover:text-foreground-text">
+            {project.description}
+          </span>
+        </a>
       ))}
     </div>
   </div>

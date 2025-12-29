@@ -7,7 +7,7 @@ export const Link = ({
   children: React.ReactNode;
   className?: string;
 }) => {
-  const baseStyles = "underline text-white hover:text-link-hover transition-colors";
+  const baseStyles = "font-medium text-foreground hover:text-link-hover transition-colors";
   
   return (
     <a
