@@ -12,9 +12,9 @@ const projects = [
     href: "https://farcaster.xyz/~/channel/dash",
   },
   {
-    name: "Mirror Studio",
+    name: "Studio",
     description: "Clothing model image generator",
-    href: "https://github.com/benbaessler/mirrorstudio",
+    href: "https://github.com/benbaessler/studio",
   },
 ];
 
