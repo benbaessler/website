@@ -2,11 +2,6 @@ import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    name: "Epfiles",
-    description: "RAG-powered search tool for the Epstein files",
-    href: "https://github.com/benbaessler/epfiles",
-  },
-  {
     name: "Dash",
     description: "Mini app for exploring videos on Farcaster",
     href: "https://farcaster.xyz/~/channel/dash",
