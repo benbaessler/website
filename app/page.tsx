@@ -34,7 +34,6 @@ export default function Home() {
 
         <p className="animate-entrance text-base" data-delay="4">
           You can contact me at{" "}
-          <Link href="https://x.com/benbassler">@benbassler</Link> or{" "}
           <Link href="mailto:hi@benbassler.com">hi@benbassler.com</Link>.
         </p>
       </div>
