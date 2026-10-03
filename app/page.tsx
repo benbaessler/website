@@ -1,5 +1,5 @@
 import { Link } from "./components/link";
-import { Projects } from "./components/projects";
+import { MyWork } from "./components/projects";
 
 export default function Home() {
   return (
@@ -14,13 +14,13 @@ export default function Home() {
 
         <div className="flex flex-col gap-5 text-base leading-relaxed">
           <p className="animate-entrance" data-delay="2">
-            I'm a software engineer from Germany. Currently building niche iOS
+            I&apos;m a software engineer from Germany. Currently building niche iOS
             apps. Deeply passionate about design and great user experience.
           </p>
         </div>
 
         <div className="animate-entrance" data-delay="3">
-          <Projects />
+          <MyWork />
         </div>
 
         <p className="animate-entrance text-base" data-delay="4">
